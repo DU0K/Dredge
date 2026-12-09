@@ -1514,6 +1514,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -1461304994638716399, guid: 077d867553170454eaf3fc9fcaf92b64, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9d070c0c1eb145042a23cd85254b64b4, type: 2}
     - target: {fileID: 919132149155446097, guid: 077d867553170454eaf3fc9fcaf92b64, type: 3}
       propertyPath: m_Name
       value: kade
