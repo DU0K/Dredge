@@ -17,12 +17,12 @@ public class BoatMovement : MonoBehaviour
     private void FixedUpdate()
     {
         Vector2 moveInput = InputManager.Instance.MoveInput;
-        float turn = moveInput.x * turnSpeed * Time.fixedDeltaTime;
-        Quaternion turnRotation = Quaternion.Euler(0f, turn, 0f);
+        float turn = moveInput.x * turnSpeed;
+        Quaternion turnRotation = Quaternion.Euler(0f, turn * Time.deltaTime, 0f);
 
-        if (rb.linearVelocity.magnitude <= maxSpeed)
+        if (rb.linearVelocity.magnitude <= maxSpeed && InputManager.Instance.MoveInput.magnitude != 0)
         {
-            rb.AddForce(transform.forward * moveInput.y * acceleration, ForceMode.Force);
+            rb.AddForce(transform.forward * moveInput.y * acceleration * Time.deltaTime, ForceMode.Force);
         }
         rb.MoveRotation(rb.rotation * turnRotation);
     }
