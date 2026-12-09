@@ -3,31 +3,65 @@ using UnityEngine.InputSystem;
 
 public class InputManager : MonoBehaviour
 {
+    public static InputManager Instance { get; private set; }
+
     [SerializeField] private InputActionAsset inputActionAsset;
+
     //GUI
-    protected InputActionMap GUIInputActionMap;
-    protected InputAction select;
-    protected InputAction hook;
+    private InputActionMap guiInputActionMap;
+    private InputAction selectAction;
+    private InputAction hookAction;
+    private InputAction guiSwitchFishAction;
+
     //Boat
-    protected InputActionMap boatInputActionMap;
-    protected InputAction move;
-    protected InputAction fish;
+    private InputActionMap boatInputActionMap;
+    private InputAction moveAction;
+    private InputAction boatSwitchFishAction;
+
+    public Vector2 MoveInput => moveAction.ReadValue<Vector2>();
+    public bool SelectPressed => selectAction.WasPressedThisFrame();
+    public bool HookPressed => hookAction.WasPressedThisFrame();
+    public bool SwitchFishPressed => (guiInputActionMap.enabled && guiSwitchFishAction.WasPressedThisFrame()) || (boatInputActionMap.enabled && boatSwitchFishAction.WasPressedThisFrame());
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
+
+        guiInputActionMap = inputActionAsset.FindActionMap("GUI");
+        selectAction = guiInputActionMap.FindAction("Select");
+        hookAction = guiInputActionMap.FindAction("Hook");
+        guiSwitchFishAction = guiInputActionMap.FindAction("switchFish");
+
+        boatInputActionMap = inputActionAsset.FindActionMap("Boat");
+        moveAction = boatInputActionMap.FindAction("Move");
+        boatSwitchFishAction = boatInputActionMap.FindAction("switchFish");
+    }
+
+    private void OnEnable()
+    {
+        EnableBoatInput();
+    }
 
     private void OnDisable()
     {
-        GUIInputActionMap.Disable();
+        guiInputActionMap.Disable();
+        boatInputActionMap.Disable();
     }
 
-    protected virtual void Start()
+    public void EnableGUIInput()
     {
-        GUIInputActionMap = inputActionAsset.FindActionMap("GUI");
-        select = GUIInputActionMap.FindAction("Select");
-        hook = GUIInputActionMap.FindAction("Hook");
+        guiInputActionMap.Enable();
+        boatInputActionMap.Disable();
+    }
 
-        boatInputActionMap = inputActionAsset.FindActionMap("Boat");
-        move = boatInputActionMap.FindAction("Move");
-        fish = boatInputActionMap.FindAction("Fish");
-
-        GUIInputActionMap.Enable();
+    public void EnableBoatInput()
+    {
+        guiInputActionMap.Disable();
+        boatInputActionMap.Enable();
     }
 }

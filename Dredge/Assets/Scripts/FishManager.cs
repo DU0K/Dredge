@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class FishManager : InputManager
+public class FishManager : MonoBehaviour
 {
     [System.Serializable]
     public class Fish
