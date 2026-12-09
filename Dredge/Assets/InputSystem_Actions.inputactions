@@ -16,7 +16,7 @@
                     "initialStateCheck": true
                 },
                 {
-                    "name": "Fish",
+                    "name": "switchFish",
                     "type": "Button",
                     "id": "ba687bbc-c9a1-412b-94d4-d374373ede0a",
                     "expectedControlType": "",
@@ -143,7 +143,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Fish",
+                    "action": "switchFish",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
@@ -157,6 +157,15 @@
                     "name": "Select",
                     "type": "Button",
                     "id": "1177ab53-e09b-4f8d-be1a-c355c325b7b5",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "switchFish",
+                    "type": "Button",
+                    "id": "6ed2725b-7c17-4897-82cf-91a904fac78a",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -192,6 +201,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Select",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "990c6f6a-14e1-4744-9b19-d967306bdecd",
+                    "path": "<Keyboard>/f",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "switchFish",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
