@@ -1,10 +1,9 @@
 using System;
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class QuickTimeEvent : InputManager
+public class QuickTimeEvent : MonoBehaviour
 {
     [SerializeField] private RectTransform trigger;
     [SerializeField] private GameObject target;
@@ -16,31 +15,63 @@ public class QuickTimeEvent : InputManager
     private float zoneEndAngle;
     private float currentAngle;
 
-    List<Vector2> targetPositions = new List<Vector2>();
+    private List<Vector2> targetPositions = new List<Vector2>();
+    private List<GameObject> spawnedTargets = new List<GameObject>();
+    private object lastFish;
 
     public event Action onHook;
 
-    private void Start()
+    private void Awake()
     {
-        base.Start();
         fishManager = FindAnyObjectByType<FishManager>();
     }
 
+    private void OnEnable()
+    {
+        ResetQTE();
+    }
+
+    public void ResetQTE()
+    {
+        targetPositions.Clear();
+        currentAngle = 0f;
+
+        foreach (GameObject obj in spawnedTargets)
+        {
+            if (obj != null) Destroy(obj);
+        }
+        spawnedTargets.Clear();
+    }
 
     private void Update()
     {
-        if(fishManager._fish.Length > 0)
-        {
-            if (targetPositions.Count < fishManager._fish[0].Locations.Length)
-            {
-                AddRandomTarget();
-            }
+        if (fishManager == null || fishManager._fish.Length == 0) return;
 
-            currentAngle = (currentAngle + fishManager._fish[0].speed * Time.deltaTime) % 360f;
-            trigger.localEulerAngles = new Vector3(0f, 0f, -currentAngle);
-            if (hook.WasPressedThisFrame() && CheckForOverlap(currentAngle, currentAngle))
+        // Reset automatisch als er een andere vis vooraan in de lijst staat
+        if (fishManager._fish[0] != lastFish)
+        {
+            lastFish = fishManager._fish[0];
+            ResetQTE();
+        }
+
+        if (targetPositions.Count < fishManager._fish[0].Locations.Length)
+        {
+            AddRandomTarget();
+        }
+
+        currentAngle = (currentAngle + fishManager._fish[0].speed * Time.deltaTime) % 360f;
+        trigger.localEulerAngles = new Vector3(0f, 0f, -currentAngle);
+
+        if (InputManager.Instance.HookPressed)
+        {
+            if (CheckForOverlap(currentAngle, currentAngle))
             {
+                Debug.Log("RAAK! onHook wordt aangeroepen. Aantal listeners: " + (onHook?.GetInvocationList().Length ?? 0));
                 onHook?.Invoke();
+            }
+            else
+            {
+                Debug.Log($"MIS! Huidige hoek: {currentAngle}");
             }
         }
     }
@@ -57,15 +88,15 @@ public class QuickTimeEvent : InputManager
         {
             targetPositions.Add(new Vector2(zoneStartAngle, zoneEndAngle));
 
-            Instantiate(target, transform.position, Quaternion.Euler(0f, 0f, -zoneStartAngle), transform)
-                .GetComponent<Image>().fillAmount = currentQTE.size / 360f;
+            GameObject newTarget = Instantiate(target, transform.position, Quaternion.Euler(0f, 0f, -zoneStartAngle), transform);
+            newTarget.GetComponent<Image>().fillAmount = currentQTE.size / 360f;
+            spawnedTargets.Add(newTarget);
         }
         else
         {
             targetPositions.Add(Vector2.zero);
         }
     }
-
 
     private bool CheckForOverlap(float positionA, float positionB)
     {
