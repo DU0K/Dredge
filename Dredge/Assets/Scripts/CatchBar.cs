@@ -12,6 +12,24 @@ public class CatchBar : MonoBehaviour
     private float maxY;
     private float minY;
 
+    private void Awake()
+    {
+        fishGUI = FindAnyObjectByType<FishGUI>();
+        quickTimeEvent = FindAnyObjectByType<QuickTimeEvent>();
+
+        RectTransform parentRect = hook.parent as RectTransform;
+        maxY = parentRect.rect.yMax - (hook.rect.height * (1f - hook.pivot.y));
+        minY = parentRect.rect.yMin + (hook.rect.height * hook.pivot.y);
+    }
+
+    private void OnEnable()
+    {
+        if (quickTimeEvent != null)
+        {
+            quickTimeEvent.onHook += boostHook;
+        }
+    }
+
     private void OnDisable()
     {
         resetHook();
@@ -19,21 +37,6 @@ public class CatchBar : MonoBehaviour
         {
             quickTimeEvent.onHook -= boostHook;
         }
-    }
-
-    private void Start()
-    {
-        fishGUI = FindAnyObjectByType<FishGUI>();
-        quickTimeEvent = FindAnyObjectByType<QuickTimeEvent>();
-
-        if (quickTimeEvent != null)
-        {
-            quickTimeEvent.onHook += boostHook;
-        }
-
-        RectTransform parentRect = hook.parent as RectTransform;
-        maxY = parentRect.rect.yMax - (hook.rect.height * (1f - hook.pivot.y));
-        minY = parentRect.rect.yMin + (hook.rect.height * hook.pivot.y);
     }
 
     private void Update()
