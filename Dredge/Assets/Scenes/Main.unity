@@ -10930,6 +10930,7 @@ GameObject:
   - component: {fileID: 1703416713}
   - component: {fileID: 1703416717}
   - component: {fileID: 1703416716}
+  - component: {fileID: 1703416718}
   m_Layer: 0
   m_Name: CinemachineCamera
   m_TagString: Untagged
@@ -11070,7 +11071,7 @@ MonoBehaviour:
   VerticalAxis:
     Value: 30
     Center: 30
-    Range: {x: -10, y: 45}
+    Range: {x: -10, y: 89}
     Wrap: 0
     Recentering:
       Enabled: 1
@@ -11087,6 +11088,21 @@ MonoBehaviour:
       Wait: 1
       Time: 2
     Restrictions: 0
+--- !u!114 &1703416718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703416711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fc4e24a3ea500419ec41921faf1d4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraTransition
+  cineCam: {fileID: 1703416713}
+  topDownAngle: 89
+  transitionSpeed: 3
 --- !u!1001 &1708735695
 PrefabInstance:
   m_ObjectHideFlags: 0
