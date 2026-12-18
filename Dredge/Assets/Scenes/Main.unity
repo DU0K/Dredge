@@ -699,7 +699,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 929b3f8c03ab2a348abef9b3b7f6724a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: 929b3f8c03ab2a348abef9b3b7f6724a, type: 3}
       propertyPath: m_Name
       value: roodwit groot huis
@@ -1558,7 +1558,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: ca6cc2f0077820f499acb4ef2527e8bd, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: ca6cc2f0077820f499acb4ef2527e8bd, type: 3}
       propertyPath: m_Name
       value: tent groot blauw
@@ -2705,7 +2705,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: m_Name
       value: roodwit middelhuisjes (2)
@@ -2775,6 +2775,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 13.025
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (1)
@@ -2844,6 +2848,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 48.542
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (4)
@@ -3181,6 +3189,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -75.515015
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (6)
@@ -3369,6 +3381,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BoatMovement
   acceleration: 25
   maxSpeed: 10
+  minSpeed: 2
   turnSpeed: 50
 --- !u!65 &674467439
 BoxCollider:
@@ -4117,6 +4130,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -21.479
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (8)
@@ -4468,7 +4485,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: fe318d488efb05b4094fd1cf844ccc05, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: fe318d488efb05b4094fd1cf844ccc05, type: 3}
       propertyPath: m_Name
       value: groothuis met balkon 1
@@ -5430,6 +5447,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 13.025
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (3)
@@ -5863,7 +5884,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: m_Name
       value: roodwit middelhuisjes (1)
@@ -6213,6 +6234,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -26.198
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (5)
@@ -6420,6 +6445,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 6.568
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (7)
@@ -6720,6 +6749,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -64.76
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (10)
@@ -7264,7 +7297,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: m_Name
       value: roodwit middelhuisjes
@@ -7671,6 +7704,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 79.345
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (2)
@@ -7731,6 +7768,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: a6a6aaba2a6062546ad7cb4ff854abb7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: a6a6aaba2a6062546ad7cb4ff854abb7, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: a6a6aaba2a6062546ad7cb4ff854abb7, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -8901,6 +8942,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat
@@ -9151,8 +9196,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1640452718}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.21871641, y: 0, z: 0, w: 0.9757885}
-  m_LocalPosition: {x: 0, y: 4.6947355, z: -7.23461}
+  m_LocalRotation: {x: 0.15465586, y: 0.6899867, z: -0.15465589, w: 0.68998665}
+  m_LocalPosition: {x: -34.434612, y: 3.5247366, z: 10.500001}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9953,7 +9998,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: ea0b54391bf1b5145aa859ca70ef8317, type: 3}
       propertyPath: m_Name
       value: roodwit middelhuisjes (3)
@@ -10014,7 +10059,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 63a37e9140e99a04ba5d351d31b90ebd, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: 63a37e9140e99a04ba5d351d31b90ebd, type: 3}
       propertyPath: m_Name
       value: tentjemetvlaggen
@@ -10593,6 +10638,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (9)
@@ -10784,6 +10833,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -64.76
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c698b3846af3a784288652212f913c34, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: c698b3846af3a784288652212f913c34, type: 3}
       propertyPath: m_Name
       value: krat (11)
@@ -11597,7 +11650,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: e7adb50d958a75345829e601d806a5b5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a352cb2cbcf394a428900628c1bcd7c2, type: 2}
+      objectReference: {fileID: 2100000, guid: a6d1ae0d86a2b8a42b08a38ac1f86a22, type: 2}
     - target: {fileID: 919132149155446097, guid: e7adb50d958a75345829e601d806a5b5, type: 3}
       propertyPath: m_Name
       value: roodwit klein huisje
